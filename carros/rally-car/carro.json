@@ -1,0 +1,12 @@
+{
+  "nome": "rally car",
+  "pasta": "rally-car",
+  "largura": 535,
+  "altura": 374,
+  "angulos": [
+    "rally-car_1.png",
+    "rally-car_2.png",
+    "rally-car_3.png",
+    "rally-car_4.png"
+  ]
+}
